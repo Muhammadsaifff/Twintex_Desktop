@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1075649524637",
+    "project_id": "twintex-60ac9",
+    "storage_bucket": "twintex-60ac9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075649524637:android:cb14000ce83db788573574",
+        "android_client_info": {
+          "package_name": "com.example.twintex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAf7olG5flw5QgX8IPHvtTDWfw0uaggZjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
